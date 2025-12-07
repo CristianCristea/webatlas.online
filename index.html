@@ -1,0 +1,644 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebAtlas – AI Dota 2 Coaching</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4,
+      h5,
+      h6 {
+        font-family: "Chakra Petch", sans-serif;
+        font-weight: 700;
+        font-style: normal;
+      }
+
+      .font-chakra {
+        font-family: "Chakra Petch", sans-serif;
+      }
+    </style>
+  </head>
+  <body class="bg-slate-950 text-slate-100">
+    <!-- Fullscreen header in eSports-style -->
+    <header class="min-h-screen bg-slate-950 text-slate-100 flex flex-col">
+      <!-- Top nav -->
+      <div class="border-b border-slate-800">
+        <div
+          class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4"
+        >
+          <!-- Logo left -->
+          <div class="flex items-center gap-3">
+            <span
+              class="text-lg font-semibold tracking-[0.3em] uppercase font-chakra font-extrabold"
+            >
+              WebAtlas
+            </span>
+          </div>
+
+          <!-- Center nav -->
+          <nav
+            class="hidden gap-8 text-xs font-semibold tracking-[0.25em] uppercase text-slate-300 md:flex"
+          >
+            <a href="#" class="hover:text-white">Home</a>
+            <a href="#about" class="hover:text-white">How it works</a>
+            <a href="#faq" class="hover:text-white">FAQ</a>
+          </nav>
+
+          <!-- Right CTA -->
+          <div class="flex items-center gap-6">
+            <span
+              class="hidden text-xs font-semibold tracking-[0.25em] uppercase text-slate-400 md:inline"
+            >
+              Beta
+            </span>
+            <a
+              href="#waitlist"
+              class="bg-red-600 px-8 py-3 text-sm font-semibold tracking-[0.3em] uppercase text-white hover:bg-red-500"
+            >
+              JOIN WAITLIST
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero -->
+      <div class="flex flex-1 items-center">
+        <div
+          class="mx-auto flex max-w-4xl flex-col items-center px-6 text-center"
+        >
+          <h1
+            class="text-3xl font-extrabold tracking-[0.35em] uppercase sm:text-4xl md:text-5xl lg:text-6xl"
+          >
+            WebAtlas Dota 2
+          </h1>
+          <h2
+            class="mt-3 text-2xl font-extrabold tracking-[0.35em] uppercase text-slate-300 sm:text-3xl md:text-4xl"
+          >
+            AI Coaching Platform
+          </h2>
+
+          <p class="mt-6 max-w-2xl text-sm text-slate-400 sm:text-base">
+            Presenting
+            <span class="font-semibold text-slate-200">WebAtlas</span>, the
+            AI-powered Dota 2 coach that analyzes your matches and tells you
+            exactly what went wrong — and what to do next game.
+          </p>
+
+          <div
+            class="mt-12 flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-center"
+          >
+            <a
+              href="#waitlist"
+              class="bg-red-600 px-14 py-4 text-sm font-semibold tracking-[0.35em] uppercase text-white hover:bg-red-500"
+            >
+              JOIN WAITLIST
+            </a>
+
+            <a
+              href="#demo"
+              class="border border-slate-400 px-14 py-4 text-sm font-semibold tracking-[0.35em] uppercase text-slate-100 hover:border-white"
+            >
+              VIEW DEMO REPORT
+            </a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- How it works section -->
+    <section
+      id="about"
+      class="border-t border-slate-800 bg-slate-950 py-16 sm:py-20"
+    >
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="text-center mb-12 sm:mb-16">
+          <h2
+            class="text-2xl sm:text-3xl md:text-4xl font-extrabold uppercase tracking-[0.25em]"
+          >
+            How WebAtlas Works
+          </h2>
+          <p class="mt-4 text-sm text-slate-400 sm:text-base max-w-2xl mx-auto">
+            Three simple steps: connect your Dota account, play as usual, and
+            let the AI break down your matches into clear, actionable coaching.
+          </p>
+        </div>
+
+        <div class="grid gap-8 sm:grid-cols-3 sm:gap-10 text-sm text-slate-300">
+          <!-- Step 1 -->
+          <div class="flex flex-col items-start gap-3">
+            <span
+              class="inline-flex h-8 w-8 items-center justify-center border border-slate-600 text-[11px] font-semibold tracking-[0.2em] uppercase"
+            >
+              01
+            </span>
+            <h3
+              class="font-chakra text-base font-semibold uppercase tracking-[0.15em]"
+            >
+              Connect your account
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-400">
+              Log in with Steam and link your Dota 2 profile. WebAtlas pulls
+              your recent matches via OpenDota — no overlays or extra software.
+            </p>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="flex flex-col items-start gap-3">
+            <span
+              class="inline-flex h-8 w-8 items-center justify-center border border-slate-600 text-[11px] font-semibold tracking-[0.2em] uppercase"
+            >
+              02
+            </span>
+            <h3
+              class="font-chakra text-base font-semibold uppercase tracking-[0.15em]"
+            >
+              Play your games
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-400">
+              Queue ranked just like you always do. After each match, WebAtlas
+              collects key stats: farm, fights, deaths, item timings and more.
+            </p>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="flex flex-col items-start gap-3">
+            <span
+              class="inline-flex h-8 w-8 items-center justify-center border border-slate-600 text-[11px] font-semibold tracking-[0.2em] uppercase"
+            >
+              03
+            </span>
+            <h3
+              class="font-chakra text-base font-semibold uppercase tracking-[0.15em]"
+            >
+              Get AI coaching
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-400">
+              WebAtlas turns your data into a clean report: top mistakes, what
+              you did well, and one focus goal for your next game so you can
+              actually improve.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="mt-12 text-center">
+      <a
+        href="#waitlist"
+        class="bg-red-600 px-14 py-4 text-sm font-semibold tracking-[0.35em] uppercase text-white hover:bg-red-500"
+      >
+        JOIN WAITLIST
+      </a>
+    </div>
+
+    <!-- Demo report section -->
+    <section
+      id="demo"
+      class="border-t border-slate-800 bg-slate-950 py-16 sm:py-20 -mt-2"
+    >
+      <div class="mx-auto max-w-5xl px-6">
+        <div class="text-center mb-10">
+          <h2
+            class="text-2xl sm:text-3xl font-extrabold uppercase tracking-[0.25em]"
+          >
+            Demo AI Report
+          </h2>
+          <p class="mt-4 text-sm text-slate-400 sm:text-base max-w-2xl mx-auto">
+            This is an example of the kind of coaching WebAtlas will generate
+            after your games.
+          </p>
+        </div>
+
+        <div
+          class="border border-slate-800 bg-slate-900/60 px-6 py-6 text-sm text-slate-200"
+        >
+          <div
+            class="flex flex-col gap-2 sm:flex-row sm:items-center sm:justify-between border-b border-slate-800 pb-4"
+          >
+            <div>
+              <p class="font-chakra text-base uppercase tracking-[0.15em]">
+                Juggernaut – Safe Lane
+              </p>
+              <p class="text-xs text-slate-500">
+                Ranked Match • 38:24 • Loss • -24 MMR
+              </p>
+            </div>
+            <div class="text-right text-xs text-slate-400">
+              <p>KDA: <span class="text-slate-100">10 / 7 / 12</span></p>
+              <p>GPM / XPM: <span class="text-slate-100">605 / 670</span></p>
+            </div>
+          </div>
+
+          <div class="mt-4 grid gap-6 sm:grid-cols-2">
+            <div>
+              <h3
+                class="font-chakra text-xs uppercase tracking-[0.2em] text-slate-400"
+              >
+                Top Mistakes (AI)
+              </h3>
+              <ul class="mt-2 space-y-2 text-xs text-slate-300">
+                <li>
+                  – 4 solo deaths between minutes 14–23 while pushing unsafe
+                  lanes with no vision.
+                </li>
+                <li>
+                  – Joined 2 major teamfights before BKB timing, died first both
+                  times.
+                </li>
+                <li>
+                  – Ignored 3 safe jungle camps to contest low-value mid lane
+                  farm alone.
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h3
+                class="font-chakra text-xs uppercase tracking-[0.2em] text-slate-400"
+              >
+                Next Match Focus
+              </h3>
+              <p class="mt-2 text-xs text-slate-300">
+                Farm safely after your first big item and avoid any fights where
+                you are the first hero showing on the wave. Only commit when at
+                least 2 teammates are nearby and you have vision of key enemy
+                stuns.
+              </p>
+
+              <h3
+                class="mt-4 font-chakra text-xs uppercase tracking-[0.2em] text-slate-400"
+              >
+                Strengths
+              </h3>
+              <ul class="mt-2 space-y-1 text-xs text-slate-300">
+                <li>– Strong farming patterns (605 GPM in a losing game).</li>
+                <li>– Good item progression: BFury → Manta → BKB → Abyssal.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="waitlist"
+      class="border-t border-slate-800 bg-slate-950 py-16 sm:py-20"
+    >
+      <div class="mx-auto max-w-3xl px-6">
+        <div class="text-center mb-8">
+          <h2
+            class="text-2xl sm:text-3xl font-extrabold uppercase tracking-[0.25em]"
+          >
+            Join the WebAtlas Waitlist
+          </h2>
+          <p class="mt-4 text-sm text-slate-400 sm:text-base max-w-xl mx-auto">
+            Be the first to try AI-powered Dota 2 coaching. Enter your email
+            below and we’ll invite you as we roll out early access.
+          </p>
+        </div>
+
+        <!-- Brevo form wrapper (keep ids/classes for Brevo JS) -->
+        <div class="sib-form text-left">
+          <div id="sib-form-container" class="sib-form-container">
+            <!-- Error message -->
+            <div
+              id="error-message"
+              class="sib-form-message-panel hidden mb-4 text-sm rounded border border-red-500/60 bg-red-950/40 text-red-300 px-4 py-3"
+            >
+              <div
+                class="sib-form-message-panel__text sib-form-message-panel__text--center flex items-center gap-2"
+              >
+                <svg
+                  viewBox="0 0 512 512"
+                  class="sib-icon sib-notification__icon size-4 shrink-0"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M256 40c118.621 0 216 96.075 216 216 0 119.291-96.61 216-216 216-119.244 0-216-96.562-216-216 0-119.203 96.602-216 216-216m0-32C119.043 8 8 119.083 8 256c0 136.997 111.043 248 248 248s248-111.003 248-248C504 119.083 392.957 8 256 8zm-11.49 120h22.979c6.823 0 12.274 5.682 11.99 12.5l-7 168c-.268 6.428-5.556 11.5-11.99 11.5h-8.979c-6.433 0-11.722-5.073-11.99-11.5l-7-168c-.283-6.818 5.167-12.5 11.99-12.5zM256 340c-15.464 0-28 12.536-28 28s12.536 28 28 28 28-12.536 28-28-12.536-28-28-28z"
+                  />
+                </svg>
+                <span class="sib-form-message-panel__inner-text">
+                  Something went wrong while saving your signup. Please try
+                  again in a moment.
+                </span>
+              </div>
+            </div>
+
+            <!-- Success message -->
+            <div
+              id="success-message"
+              class="sib-form-message-panel hidden mb-4 text-sm rounded border border-emerald-500/50 bg-emerald-900/40 text-emerald-200 px-4 py-3"
+            >
+              <div
+                class="sib-form-message-panel__text sib-form-message-panel__text--center flex items-center gap-2"
+              >
+                <svg
+                  viewBox="0 0 512 512"
+                  class="sib-icon sib-notification__icon size-4 shrink-0"
+                >
+                  <path
+                    fill="currentColor"
+                    d="M256 8C119.033 8 8 119.033 8 256s111.033 248 248 248 248-111.033 248-248S392.967 8 256 8zm0 464c-118.664 0-216-96.055-216-216 0-118.663 96.055-216 216-216 118.664 0 216 96.055 216 216 0 118.663-96.055 216-216 216zm141.63-274.961L217.15 376.071c-4.705 4.667-12.303 4.637-16.97-.068l-85.878-86.572c-4.667-4.705-4.637-12.303.068-16.97l8.52-8.451c4.705-4.667 12.303-4.637 16.97.068l68.976 69.533 163.441-162.13c4.705-4.667 12.303-4.637 16.97.068l8.451 8.52c4.668 4.705 4.637 12.303-.068 16.97z"
+                  />
+                </svg>
+                <span class="sib-form-message-panel__inner-text">
+                  You&#039;re in! Your waitlist signup has been confirmed.
+                </span>
+              </div>
+            </div>
+
+            <!-- Container -->
+            <div
+              id="sib-container"
+              class="sib-container--large sib-container--vertical border border-slate-800 bg-slate-900/60 p-6 text-sm"
+            >
+              <form
+                id="sib-form"
+                method="POST"
+                action="https://dbc12c26.sibforms.com/serve/MUIFAOsUZuGG0J8-f3q-5cmwUbqKj2NMrK9aCcVIIucMBRfSGYxEmYe-oOhDO03Fss2DGpgrOTsUk5DlVMBA6ORnBSRoUruhUOQvW7-xrnrM9TzUpWC-9HGUSVaZRz0Y3dwdFVhJ1si4gjRQb12CDuC9W0fmNuhEHO5g1DKgUYDz6_yNHcL8Nl2VeuAXbafdp5CY9Uz26MwYRNHA7w=="
+                data-type="subscription"
+                class="space-y-4"
+              >
+                <!-- Email (matches Brevo's EMAIL field) -->
+                <div class="sib-input sib-form-block">
+                  <div
+                    class="form__entry entry_block flex flex-col gap-2 sm:flex-row sm:items-center"
+                  >
+                    <label
+                      for="EMAIL"
+                      class="entry__label text-xs font-semibold tracking-[0.2em] uppercase text-slate-300 sm:w-40"
+                      data-required="*"
+                    >
+                      Email
+                    </label>
+                    <div class="entry__field flex-1 space-y-1">
+                      <input
+                        class="input w-full border border-slate-700 bg-slate-950 px-3 py-3 text-sm text-slate-100 placeholder:text-slate-500 focus:border-red-500 focus:outline-none"
+                        type="email"
+                        id="EMAIL"
+                        name="EMAIL"
+                        autocomplete="off"
+                        placeholder="you@example.com"
+                        data-required="true"
+                        required
+                      />
+                      <label
+                        class="entry__error entry__error--primary hidden mt-1 rounded border border-red-500/60 bg-red-950/40 px-2 py-1 text-xs text-red-300"
+                      ></label>
+                      <p
+                        class="entry__specification text-[11px] text-slate-500"
+                      >
+                        Provide your email address to subscribe. For example:
+                        abc@xyz.com
+                      </p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Rank dropdown (optional, matches Brevo RANK field) -->
+                <div class="sib-select sib-form-block">
+                  <div
+                    class="form__entry entry_block flex flex-col gap-2 sm:flex-row sm:items-center"
+                  >
+                    <label
+                      for="RANK"
+                      class="entry__label text-xs font-semibold tracking-[0.2em] uppercase text-slate-300 sm:w-40"
+                    >
+                      Rank <span class="text-slate-500">(optional)</span>
+                    </label>
+                    <div class="entry__field flex-1 space-y-1">
+                      <select
+                        id="RANK"
+                        name="RANK"
+                        class="input w-full border border-slate-700 bg-slate-950 px-3 py-3 text-sm text-slate-100 focus:border-red-500 focus:outline-none"
+                      >
+                        <option value="" disabled selected hidden>
+                          Select your rank
+                        </option>
+                        <option value="1">Herald</option>
+                        <option value="2">Guardian</option>
+                        <option value="3">Crusader</option>
+                        <option value="4">Archon</option>
+                        <option value="5">Legend</option>
+                        <option value="6">Ancient</option>
+                        <option value="7">Divine</option>
+                        <option value="8">Immortal</option>
+                      </select>
+                      <label
+                        class="entry__error entry__error--primary hidden mt-1 rounded border border-red-500/60 bg-red-950/40 px-2 py-1 text-xs text-red-300"
+                      ></label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Opt-in (required, matches Brevo OPT_IN field) -->
+                <div class="sib-optin sib-form-block" data-required="true">
+                  <div class="form__entry entry_mcq space-y-1">
+                    <label
+                      for="OPT_IN"
+                      class="entry__label text-xs font-semibold tracking-[0.2em] uppercase text-slate-300"
+                      data-required="*"
+                    >
+                      Opt-in
+                    </label>
+
+                    <label
+                      for="OPT_IN"
+                      class="form__label-row entry__choice flex cursor-pointer items-start gap-2 text-xs text-slate-300 mt-2"
+                    >
+                      <input
+                        type="checkbox"
+                        class="input_replaced mt-1 h-4 w-4 rounded border-slate-600 bg-slate-950 text-red-500 focus:ring-red-500"
+                        value="1"
+                        id="OPT_IN"
+                        name="OPT_IN"
+                        required
+                      />
+
+                      <div>
+                        <p>
+                          I agree to receive WebAtlas early-access updates and
+                          accept the privacy policy.
+                        </p>
+                        <p
+                          class="entry__specification mt-1 text-[11px] text-slate-500"
+                        >
+                          You may unsubscribe at any time using the link in our
+                          emails.
+                        </p>
+                      </div>
+                    </label>
+
+                    <label
+                      class="entry__error entry__error--primary hidden mt-1 rounded border border-red-500/60 bg-red-950/40 px-2 py-1 text-xs text-red-300"
+                    ></label>
+                  </div>
+                </div>
+
+                <!-- Submit -->
+                <div class="pt-2 sib-form-block">
+                  <button
+                    class="sib-form-block__button sib-form-block__button-with-loader w-full bg-red-600 px-6 py-4 text-sm font-semibold tracking-[0.3em] uppercase text-white hover:bg-red-500"
+                    form="sib-form"
+                    type="submit"
+                  >
+                    <svg
+                      class="icon clickable__icon progress-indicator__icon sib-hide-loader-icon hidden"
+                      viewBox="0 0 512 512"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M460.116 373.846l-20.823-12.022c-5.541-3.199-7.54-10.159-4.663-15.874 30.137-59.886 28.343-131.652-5.386-189.946-33.641-58.394-94.896-95.833-161.827-99.676C261.028 55.961 256 50.751 256 44.352V20.309c0-6.904 5.808-12.337 12.703-11.982 83.556 4.306 160.163 50.864 202.11 123.677 42.063 72.696 44.079 162.316 6.031 236.832-3.14 6.148-10.75 8.461-16.728 5.01z"
+                      />
+                    </svg>
+                    JOIN WAITLIST
+                  </button>
+                </div>
+
+                <!-- Honeypot + locale (Brevo needs these) -->
+                <input
+                  type="text"
+                  name="email_address_check"
+                  value=""
+                  class="input--hidden"
+                />
+                <input type="hidden" name="locale" value="en" />
+              </form>
+
+              <div style="padding: 8px 0">
+                <div class="sib-form__declaration" style="direction: ltr">
+                  <div class="declaration-block-icon">
+                    <!-- big SVG sphere etc -->
+                  </div>
+                  <div
+                    style="
+                      font-size: 14px;
+                      text-align: left;
+                      font-family: Helvetica, sans-serif;
+                      color: #687484;
+                      background-color: transparent;
+                    "
+                  >
+                    <p>
+                      We use Brevo as our marketing platform. By submitting this
+                      form you agree that the personal data you provided will be
+                      transferred to Brevo for processing in accordance with
+                      <a
+                        href="https://www.brevo.com/en/legal/privacypolicy/"
+                        target="_blank"
+                        >Brevo's Privacy Policy.</a
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section
+      id="faq"
+      class="border-t border-slate-800 bg-slate-950 py-16 sm:py-20"
+    >
+      <div class="mx-auto max-w-4xl px-6">
+        <h2
+          class="text-2xl sm:text-3xl font-extrabold uppercase tracking-[0.25em] text-center"
+        >
+          FAQ
+        </h2>
+
+        <div class="mt-10 space-y-6 text-sm text-slate-300">
+          <div>
+            <p
+              class="font-chakra text-xs uppercase tracking-[0.2em] text-slate-400"
+            >
+              Is WebAtlas free?
+            </p>
+            <p class="mt-1 text-xs sm:text-sm text-slate-400">
+              During early access, we’ll experiment with both free and paid
+              plans. Joining the waitlist is free and doesn’t commit you to
+              anything.
+            </p>
+          </div>
+
+          <div>
+            <p
+              class="font-chakra text-xs uppercase tracking-[0.2em] text-slate-400"
+            >
+              Do I need to install anything?
+            </p>
+            <p class="mt-1 text-xs sm:text-sm text-slate-400">
+              No overlays or extra software. WebAtlas uses OpenDota and Valve’s
+              public APIs to fetch your match data.
+            </p>
+          </div>
+
+          <div>
+            <p
+              class="font-chakra text-xs uppercase tracking-[0.2em] text-slate-400"
+            >
+              Is this affiliated with Valve or Dota 2?
+            </p>
+            <p class="mt-1 text-xs sm:text-sm text-slate-400">
+              No. WebAtlas is an independent project and is not affiliated with
+              Valve Corporation. Dota 2 is a trademark of Valve.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800 bg-slate-950 py-6">
+      <div
+        class="mx-auto max-w-5xl px-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500"
+      >
+        <span>© <span id="year"></span> WebAtlas. All rights reserved.</span>
+        <span class="mt-2 sm:mt-0">Not affiliated with Valve or Dota 2.</span>
+      </div>
+      <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+      </script>
+    </footer>
+    <script>
+      window.REQUIRED_CODE_ERROR_MESSAGE = "Please choose a country code";
+      window.LOCALE = "en";
+      window.EMAIL_INVALID_MESSAGE = window.SMS_INVALID_MESSAGE =
+        "Some details look incorrect. Please check the fields and try again.";
+      window.REQUIRED_ERROR_MESSAGE = "This field can’t be empty. ";
+      window.GENERIC_INVALID_MESSAGE =
+        "Some details look incorrect. Please check the fields and try again.";
+      window.translation = {
+        common: {
+          selectedList: "{quantity} list selected",
+          selectedLists: "{quantity} lists selected",
+          selectedOption: "{quantity} selected",
+          selectedOptions: "{quantity} selected",
+        },
+      };
+      var AUTOHIDE = Boolean(0);
+    </script>
+    <script
+      defer
+      src="https://sibforms.com/forms/end-form/build/main.js"
+    ></script>
+  </body>
+</html>
