@@ -1,0 +1,14 @@
+# Allow all robots to access the main site
+User-agent: *
+
+# Block crawling of legal pages
+Disallow: /terms
+Disallow: /privacy
+Disallow: /disclaimer
+Disallow: /impressum
+Disallow: /legal
+Disallow: /policies
+
+# Allow everything else
+Allow: /
+

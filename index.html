@@ -2,8 +2,71 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+
+    <!-- Viewport -->
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>WebAtlas – AI Dota 2 Coaching</title>
+
+    <!-- SEO: Title & Description -->
+    <title>WebAtlas – AI Dota 2 Coaching Platform</title>
+    <meta
+      name="description"
+      content="WebAtlas is an AI-powered Dota 2 coaching platform that analyzes your matches via OpenDota and turns them into clear reports with mistakes, strengths, and one focus for your next game."
+    />
+
+    <!-- SEO: Canonical URL -->
+    <link rel="canonical" href="https://webatlas.online/" />
+
+    <!-- SEO: Basic robots directive -->
+    <meta name="robots" content="index,follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://webatlas.online/" />
+    <meta
+      property="og:title"
+      content="WebAtlas – AI Dota 2 Coaching Platform"
+    />
+    <meta
+      property="og:description"
+      content="AI-powered Dota 2 coaching that breaks down your matches into clear, actionable reports so you actually improve."
+    />
+    <!-- Replace this with your real OG image path when ready -->
+    <meta property="og:image" content="https://webatlas.online/og-image.jpg" />
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="WebAtlas – AI Dota 2 Coaching Platform"
+    />
+    <meta
+      name="twitter:description"
+      content="AI-powered Dota 2 coaching that analyzes your matches and tells you exactly what went wrong and what to do next."
+    />
+    <meta name="twitter:image" content="https://webatlas.online/og-image.jpg" />
+
+    <!-- Keywords (optional, but harmless) -->
+    <meta
+      name="keywords"
+      content="Dota 2 coaching, AI Dota coach, WebAtlas, Dota coaching platform, OpenDota analysis, improve at Dota 2"
+    />
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "WebAtlas",
+        "applicationCategory": "GameApplication",
+        "operatingSystem": "Web",
+        "url": "https://webatlas.online/",
+        "description": "WebAtlas is an AI-powered Dota 2 coaching platform that analyzes your matches via OpenDota and turns them into clear, actionable coaching reports.",
+        "publisher": {
+          "@type": "Person",
+          "name": "Cristian Cristea"
+        }
+      }
+    </script>
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -612,6 +675,8 @@
         class="mx-auto max-w-5xl px-6 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-500"
       >
         <span>© <span id="year"></span> WebAtlas. All rights reserved.</span>
+        <a href="/terms.html">Terms</a>
+        <a href="/privacy.html">Privacy Policy</a>
         <span class="mt-2 sm:mt-0">Not affiliated with Valve or Dota 2.</span>
       </div>
       <script>
